@@ -47,7 +47,20 @@ a { color: #0f5132; }
 .combo .nota { color: #d1d5db; font-size: 0.9rem; }
 
 .produtos { padding: 48px 0; }
-.produtos h2, .como-funciona h2, .faq h2 { color: #0f5132; }
+.produtos h2, .programacao h2, .como-funciona h2, .faq h2 { color: #0f5132; }
+
+/* Seção Programação e IA — mesmo visual verde/dourado/creme */
+.programacao { padding: 48px 0; background: #f0f5ef; }
+.combo-mini { background: #0f5132; color: #fff; border-radius: 16px; padding: 28px 20px; text-align: center; margin: 24px 0; }
+.combo-mini h3 { margin-top: 0; font-size: 1.4rem; }
+.combo-mini .combo-sub { font-size: 1.05rem; }
+.combo-mini ul { list-style: none; padding: 0; max-width: 520px; margin: 0 auto 20px; text-align: left; }
+.combo-mini li { padding: 6px 0 6px 28px; position: relative; }
+.combo-mini li::before { content: "✓"; position: absolute; left: 0; color: #c9a227; font-weight: 800; }
+.programacao .grade { grid-template-columns: 1fr; }
+@media (min-width: 640px) {
+  .programacao .grade { grid-template-columns: repeat(3, 1fr); }
+}
 .grade { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 20px; }
 .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; }
 .card h3 { margin-top: 0; color: #0f5132; }
